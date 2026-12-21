@@ -1,7 +1,0 @@
-ASIO
-backpressure
-creational
-finalizer
-ponylang
-stdlib
-subtyping
